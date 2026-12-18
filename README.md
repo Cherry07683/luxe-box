@@ -285,13 +285,13 @@ Android application ID:
 
 Android signing credentials were successfully generated.
 
-Build status: In progress.
+Build status: Successfully completed.
 
 Build logs:
 
 https://expo.dev/accounts/cherry_0202/projects/luxe-box/builds/67589f42-35ec-4cb2-9609-de3e6c3ec8bb
 
-The standalone APK is pending successful build completion.
+The standalone Android APK was successfully built with EAS Build.
 
 ## Current Limitations
 
